@@ -1,28 +1,28 @@
 {
     "schema_version":  1,
     "status":  "configured",
-    "latest_version":  "0.1.11",
+    "latest_version":  "0.1.12",
     "artifacts":  {
                       "windows":  {
-                                      "version":  "0.1.11",
-                                      "url":  "https://github.com/Vitor-Modolo/tango-juliet-downloads/releases/download/v0.1.11/tango-juliet-0.1.11-windows.zip",
-                                      "sha256":  "39437dedc8e531378a871c9c2d39919c288f91b74f7fa2378832c79e3da1399c",
-                                      "size_bytes":  1091449477,
+                                      "version":  "0.1.12",
+                                      "url":  "https://github.com/Vitor-Modolo/tango-juliet-downloads/releases/download/v0.1.12/tango-juliet-0.1.12-windows.zip",
+                                      "sha256":  "ee604d5e8dd32933659a0a18399346c8a688b5a8dee88a8f5e79843848c3df3d",
+                                      "size_bytes":  1091468567,
                                       "install_directory":  "TANGO JULIET",
                                       "executable":  "TANGO JULIET.exe",
                                       "release_notes":  [
-                                                            "Versão 0.1.11: o jogo agora acontece no reino à beira-mar, com o museu novo na ilha: dia e noite, chuva, vento, flores, steampunk e portas que abrem no [E]. No Cretáceo: mapa de campo da Celeste em pergaminho, caderno com 13 achados, cena de chegada ao Vale, foto de campo, fuga do Paredão e travessia da manada."
+                                                            "Versão 0.1.12: a praça do começo da história agora é livre pra andar (antes você era puxado de volta pro cartaz). As portas que abrem no [E] deixam passar (tinha uma parede invisível). O cão que acompanha anda no ritmo do jogador e fica farejando no achado. O menu inicial mostra sozinho as salas abertas no mesmo Wi-Fi."
                                                         ]
                                   },
                       "macos":  {
-                                    "version":  "0.1.11",
-                                    "url":  "https://github.com/Vitor-Modolo/tango-juliet-downloads/releases/download/v0.1.11-macos/tango-juliet-0.1.11-macos.zip",
-                                    "sha256":  "1afbd11e4599e9dce04f9f51ae9695171716aecdc688ea451e3231927990bf4d",
-                                    "size_bytes":  1113077173,
+                                    "version":  "0.1.12",
+                                    "url":  "https://github.com/Vitor-Modolo/tango-juliet-downloads/releases/download/v0.1.12-macos/tango-juliet-0.1.12-macos.zip",
+                                    "sha256":  "b7e5d2b91117485ebbd22d648fcea3cc94eb99fce6112e8351cccf1d858d3bec",
+                                    "size_bytes":  1113096261,
                                     "install_directory":  "TANGO JULIET",
                                     "executable":  "TANGO JULIET.app/Contents/MacOS/TANGO JULIET",
                                     "release_notes":  [
-                                                          "Versão 0.1.11: o jogo agora acontece no reino à beira-mar, com o museu novo na ilha: dia e noite, chuva, vento, flores, steampunk e portas que abrem no [E]. No Cretáceo: mapa de campo da Celeste em pergaminho, caderno com 13 achados, cena de chegada ao Vale, foto de campo, fuga do Paredão e travessia da manada."
+                                                          "Versão 0.1.12: a praça do começo da história agora é livre pra andar (antes você era puxado de volta pro cartaz). As portas que abrem no [E] deixam passar (tinha uma parede invisível). O cão que acompanha anda no ritmo do jogador e fica farejando no achado. O menu inicial mostra sozinho as salas abertas no mesmo Wi-Fi."
                                                       ]
                                 }
                   }
