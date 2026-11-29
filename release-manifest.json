@@ -1,28 +1,28 @@
 {
     "schema_version":  1,
     "status":  "configured",
-    "latest_version":  "0.1.1",
+    "latest_version":  "0.1.11",
     "artifacts":  {
                       "windows":  {
-                                      "version":  "0.1.1",
-                                      "url":  "https://github.com/Vitor-Modolo/tango-juliet-downloads/releases/download/v0.1.1/tango-juliet-0.1.1-windows.zip",
-                                      "sha256":  "1108c80de78b39eca86a736ceb4843c3409aae8588b9526a7a5eafcebc48f534",
-                                      "size_bytes":  1776543726,
+                                      "version":  "0.1.11",
+                                      "url":  "https://github.com/Vitor-Modolo/tango-juliet-downloads/releases/download/v0.1.11/tango-juliet-0.1.11-windows.zip",
+                                      "sha256":  "39437dedc8e531378a871c9c2d39919c288f91b74f7fa2378832c79e3da1399c",
+                                      "size_bytes":  1091449477,
                                       "install_directory":  "TANGO JULIET",
                                       "executable":  "TANGO JULIET.exe",
                                       "release_notes":  [
-                                                            "Versão 0.1.1: museu, praça, porão e recepção renovados, fabricação com bancada, doca e armazém, e as novas peças de exposição."
+                                                            "Versão 0.1.11: o jogo agora acontece no reino à beira-mar, com o museu novo na ilha: dia e noite, chuva, vento, flores, steampunk e portas que abrem no [E]. No Cretáceo: mapa de campo da Celeste em pergaminho, caderno com 13 achados, cena de chegada ao Vale, foto de campo, fuga do Paredão e travessia da manada."
                                                         ]
                                   },
                       "macos":  {
-                                    "version":  "0.1.1",
-                                    "url":  "https://github.com/Vitor-Modolo/tango-juliet-downloads/releases/download/v0.1.1-macos/tango-juliet-0.1.1-macos.zip",
-                                    "sha256":  "b92d81387bc76fb5a3cebb18810ee6cefeebeebf4da398814d531cdba5326c4e",
-                                    "size_bytes":  1703082312,
+                                    "version":  "0.1.11",
+                                    "url":  "https://github.com/Vitor-Modolo/tango-juliet-downloads/releases/download/v0.1.11-macos/tango-juliet-0.1.11-macos.zip",
+                                    "sha256":  "1afbd11e4599e9dce04f9f51ae9695171716aecdc688ea451e3231927990bf4d",
+                                    "size_bytes":  1113077173,
                                     "install_directory":  "TANGO JULIET",
                                     "executable":  "TANGO JULIET.app/Contents/MacOS/TANGO JULIET",
                                     "release_notes":  [
-                                                          "Versão 0.1.1: museu, praça, porão e recepção renovados, fabricação com bancada, doca e armazém, e as novas peças de exposição."
+                                                          "Versão 0.1.11: o jogo agora acontece no reino à beira-mar, com o museu novo na ilha: dia e noite, chuva, vento, flores, steampunk e portas que abrem no [E]. No Cretáceo: mapa de campo da Celeste em pergaminho, caderno com 13 achados, cena de chegada ao Vale, foto de campo, fuga do Paredão e travessia da manada."
                                                       ]
                                 }
                   }
